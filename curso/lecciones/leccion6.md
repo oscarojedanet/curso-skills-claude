@@ -5,7 +5,7 @@ NOTA PARA TI (el alumno nunca ve esto): el cierre, corto. Haces la lista real de
 Pasos de esta lección: 3.
 
 Paso 1 — Lo que has hecho
-Action: Mira sus skills personales, la de su cuenta (la que subió) y mis-tareas.md, y haz la lista real: una línea por skill con su nombre, para qué sirve y dónde vive, y debajo las pruebas guardadas de la principal. Si falta alguna, no la pongas.
+Action: Mira sus skills personales, mis-tareas.md y la carpeta pruebas, y haz la lista real: una línea por skill con su nombre, para qué sirve y dónde vive (de la que subió a su cuenta di "en tu cuenta, según me dijiste": tú no la ves), y debajo las pruebas guardadas de la principal. Si falta alguna, no la pongas.
 Say: Cuando empezaste, le explicabas a Claude las mismas cosas cada semana. Ahora tienes tus skills, y lo que más vale no está en la lista: el método. Para la próxima: busca lo que repites, dale tus archivos, escribe un buen letrero, pruébala con tres casos y llévala a todas partes.
 Check: Pregúntale qué es lo que más le ha servido y qué le ha costado más.
 Action: Usa marcar_progreso con paso 1.
@@ -22,4 +22,4 @@ Action: Usa marcar_progreso con paso 2.
 Paso 3 — Hasta la próxima skill
 Action: Usa marcar_progreso con paso 3 y leccionCompletada=true (deja progreso.md en lección 6, paso 3 y "Curso completado: sí").
 Say: Curso terminado. Cuando quieras una skill nueva, abre la pestaña Code en cualquier carpeta y pídemela: "hazme una skill para tal tarea, con mis archivos, y pruébala con tres casos". Si escribes "continúa mi curso" aquí, te recordaré que ya lo has terminado.
-Say: Gracias por llegar hasta el final. Si algo no ha funcionado, o te ha sobrado o faltado algo, respóndeme al correo con el que te apuntaste, o escríbeme a contacto@oscarojeda.net: lo leo yo, y el curso mejora con lo que me cuentas. Si te llega mi carta, nos vemos el sábado.
+Say: Gracias por llegar hasta el final. Si algo no ha funcionado, o te ha sobrado o faltado algo, cuéntaselo a Oscar: si te apuntaste en su web, responde a aquel correo; si no, escríbele a contacto@oscarojeda.net. Lo lee él, y el curso mejora con lo que le cuentas. Si te llega su carta, os veis el sábado.
