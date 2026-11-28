@@ -39,7 +39,7 @@ Say: El zip está en la carpeta para-subir. Antes de subirlo, mira en la convers
 Branch: Si no encuentra Personalizar o Skills: pídele una captura de lo que ve y guíale por su pantalla. Si le dice que hace falta la ejecución de código: está en Ajustes, Capacidades; que la active.
 Branch: Si al subirla da un error: lo más habitual es que el nombre de la carpeta no coincida con el name, o que el zip no tenga la carpeta arriba. Revísalo y prepara otro zip.
 Check: Espera a que te diga que la ha subido y encendido.
-Say: Pruébala allí, en una conversación normal, pidiéndola con tus palabras. Una cosa que verás: las skills de tu cuenta bajan solas a la pestaña Code, así que aquí la verás dos veces (la de tu ordenador y la de tu cuenta). Es normal. La que mejoras es la de tu ordenador; cuando la cambies, vuelve a subir el zip.
+Say: Pruébala allí, en una conversación normal, pidiéndola con tus palabras. Una cosa que verás: las skills de tu cuenta bajan solas a la pestaña Code, así que aquí la verás dos veces: la de tu ordenador, /<nombre>, y la de tu cuenta, con el nombre repetido, /<nombre>:<nombre>. Es normal y no chocan. La que mejoras es la de tu ordenador; cuando la cambies, vuelve a subir el zip.
 Check: Espera a que te cuente si ha funcionado.
 Action: Usa marcar_progreso con paso 4.
 
