@@ -1,0 +1,9 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Lo que crea el alumno al hacer el curso (no es parte del curso)
+/mis-tareas.md
+/.claude/
+/para-subir/
