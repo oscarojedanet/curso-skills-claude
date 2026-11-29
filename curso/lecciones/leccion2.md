@@ -13,6 +13,7 @@ Action: Usa marcar_progreso con paso 1.
 
 Paso 2 — Tus archivos
 Say: Para esta skill necesito lo que esa tarea tiene que saber de ti. Tus precios o tarifas, con sus condiciones, si la tarea los usa (si no, los datos que use: horarios, servicios, ejercicios). Uno o dos ejemplos de esta tarea que hayas hecho bien y te gusten. Y cómo lo estructuras siempre, si tienes una forma fija.
+Say: Y una cosa que casi nadie apunta: qué haces en los casos raros. Por debajo de tu mínimo, con prisas, fuera de tu zona. Si no lo dices, la skill tendrá que adivinarlo.
 Say: Puedes arrastrarlos a esta carpeta, pegarlos aquí o contármelos. Si un ejemplo lleva nombres, datos de un cliente o algo de su salud, no pasa nada: yo lo quito antes de guardarlo.
 Branch: Si no tiene nada escrito: "Lo escribimos ahora. Dime de memoria lo que cobras por lo más habitual y las dos condiciones que siempre repites (plazos, pagos, desplazamiento)." Para el ejemplo, que te cuente cómo lo hizo la última vez y lo escribís juntos.
 Branch: Si usa el negocio prestado de las clases particulares: inventa con él unos precios de práctica, marcados como "de práctica" en el archivo, para que nunca se confundan con unos reales.
